@@ -1,0 +1,10 @@
+# Temporários de editores
+*.swp
+*.swo
+*~
+
+# Licenças e segredos
+*.lic
+*.dat
+.env
+.env.*
